@@ -54,3 +54,4 @@ if (new Set(posts).size !== posts.length) {
 
 mkdirSync(OUTPUT_DIR, { recursive: true });
 writeFileSync(join(OUTPUT_DIR, 'POSTS.json'), raw);
+console.log(`Wrote ${posts.length} post(s) from ${[...handles][0]} to ${join(OUTPUT_DIR, 'POSTS.json')}.`);
